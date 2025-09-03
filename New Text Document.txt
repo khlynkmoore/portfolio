@@ -1,0 +1,91 @@
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Mail, Github, Linkedin } from "lucide-react";
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-pink-100 to-blue-100 p-8">
+      <div className="max-w-4xl mx-auto">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
+          <h1 className="text-4xl font-bold text-gray-800">
+            Võ Lê Khánh Linh
+          </h1>
+          <p className="text-lg text-gray-600 mt-2">Ngôn ng? Anh | Ðà L?t</p>
+        </motion.div>
+
+        {/* About */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.3 }}
+        >
+          <Card className="rounded-2xl shadow-lg mb-8">
+            <CardContent className="p-6">
+              <h2 className="text-2xl font-semibold mb-4">Gi?i thi?u</h2>
+              <p className="text-gray-700 leading-relaxed">
+                Xin chào! Mình là Linh, sinh nam 2003, hi?n dang h?c Ngôn ng? Anh. 
+                Mình yêu thích s? sáng t?o, n?u an, làm bánh và khám phá nh?ng di?u m?i m?. 
+                Mình mong mu?n phát tri?n trong m?t môi tru?ng tho?i mái, t? do và thân thi?n.
+              </p>
+            </CardContent>
+          </Card>
+        </motion.div>
+
+        {/* Projects */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.5 }}
+        >
+          <h2 className="text-2xl font-semibold mb-6">D? án & S? thích</h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-6">
+                <h3 className="text-xl font-semibold mb-2">Vi?t lách</h3>
+                <p className="text-gray-700">
+                  Yêu thích vi?t, ghi chép, sáng t?o n?i dung mang tính cá nhân.
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-6">
+                <h3 className="text-xl font-semibold mb-2">?m th?c</h3>
+                <p className="text-gray-700">
+                  N?u an, làm bánh, pha ch? – v?a là s? thích v?a là cách th? hi?n b?n thân.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </motion.div>
+
+        {/* Contact */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.7 }}
+          className="mt-12 text-center"
+        >
+          <h2 className="text-2xl font-semibold mb-4">Liên h?</h2>
+          <div className="flex justify-center gap-4">
+            <Button variant="outline" size="icon">
+              <Mail className="w-5 h-5" />
+            </Button>
+            <Button variant="outline" size="icon">
+              <Github className="w-5 h-5" />
+            </Button>
+            <Button variant="outline" size="icon">
+              <Linkedin className="w-5 h-5" />
+            </Button>
+          </div>
+        </motion.div>
+      </div>
+    </div>
+  );
+}
